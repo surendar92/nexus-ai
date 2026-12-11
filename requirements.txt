@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+python-docx
+sentence-transformers
+qdrant-client>=1.10
+rank-bm25
+httpx
